@@ -1,3 +1,3 @@
 # Welcome to the Souliactyl wiki!
 
-test
+Wiki is soon
